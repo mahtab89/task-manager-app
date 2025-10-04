@@ -1,4 +1,9 @@
+import Card from "../components/Card";
 const Home = () => {
-  return <h1>Home</h1>;
+  return (
+    <div className="">
+      <Card />
+    </div>
+  );
 };
 export default Home;
